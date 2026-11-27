@@ -1,0 +1,3 @@
+# Downloaded spike data stays local.
+*/spike/data/
+.DS_Store
